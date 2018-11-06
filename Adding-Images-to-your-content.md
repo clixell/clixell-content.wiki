@@ -1,5 +1,3 @@
-  ## Adding images to a Content page
-
   You can add all kinds of images to your content type, from Thumbnails to Jumbotrons. Here are some examples with guides on
   how to implement them.
 
