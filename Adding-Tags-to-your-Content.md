@@ -5,7 +5,7 @@ You can add tags to your articles that allow them to be linked to other articles
 Go into the config for the content type you would like to add tags to, and click the "show tags" checkbox in the options section.
 
 ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-tags-1.jpg)
-*Remember to click save in the top right after checking this box*
+**Remember to click save in the top right after checking this box**
 ---
 
 Tags will appear in the main settings. You can check and uncheck which tags you would like to have included.
