@@ -7,13 +7,19 @@
 
   ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/thumbnail-example.png "Example of a thumbnail")
 
+  ---
+
   To upload a custom thumbnail to a content type, first start by altering the config of your content page, adding a new single image type to the image section with the title "Thumbnail":
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-thumbnail-1.png)
+  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-thumbnail-1.jpg)
+
+  ---
 
   Then you should go to the pages content and find the Thumbnail handle, and upload your desired image:
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-thumbnail-2.png)
+  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-thumbnail-2.jpg)
+
+  ---
 
   Call the thumbnail with the following:
 
@@ -23,19 +29,17 @@
 
   ## Galleries
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/galleries-example.png)
-
   To add a gallery to a content type, first start by altering the config of your content page, adding a new multi image type to the image section with the title "Gallery":
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-gallery-1.png)
+  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-gallery-1.jpg)
 
-  Find the gallery header in the content type:
+  ---
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-gallery-2.png)
+  Find the gallery header in the content type and select as many images as you like:
 
-  Select and upload as many images as you like:
+  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-gallery-2.jpg)
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-gallery-3.png)
+  ---
 
   Print the gallery with the following:
 
@@ -63,13 +67,19 @@
 
   ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/jumbotron-example.png)
 
+  ---
+
   To upload a jumbotron to a content type, first start by altering the config of your content page, adding a new single image type to the image section with the title "Jumbotron":
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-jumbotron-1.png)
+  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-jumbotron-1.jpg)
+
+  ---
 
   Upload your jumbotron image:
 
-  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-jumbotron-2.png)
+  ![alt text](https://github.com/clixell/clixell-content/blob/master/help-docs/images/how-to-jumbotron-2.jpg)
+
+  ---
 
   Call the jumbotron with the following code:
 
