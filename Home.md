@@ -1,6 +1,6 @@
 # CXL Content
 
-Welcome to the Clixell Content Wiki. Here you will find tutorials and documentation on everything you can do with Clixell.
+Welcome to the Clixell Content Wiki. Here you will find tutorials and documentation on everything you can do with Clixell Content.
 
 Clixell Content is a shopify app that makes creating content pages on your store super easy.
 
