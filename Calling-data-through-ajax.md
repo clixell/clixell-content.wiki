@@ -1,5 +1,3 @@
-# Calling data through ajax
-
 You can bring any data stored in your clixell app in to your shopify store using ajax. This method means that you don't have to
 call our app directly and can instead offer a service that looks like it is being created by your store.
 
