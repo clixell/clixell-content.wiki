@@ -1,5 +1,3 @@
-# Meta Fields
-
 You can add Meta Fields to your content types
 
 ### How to add
