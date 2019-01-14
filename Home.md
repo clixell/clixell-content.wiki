@@ -6,8 +6,11 @@ The app has a 'quick set up' mode which will guide you through the setup, add th
 
 For more information on the settings available, please use the navigation on the right.
 
-Live store using Clixell content: https://www.delivita.co.uk/apps/cxl-content/recipes
+### Live store using Clixell Content
+https://www.delivita.co.uk/apps/cxl-content/recipes
 
-Demo store: https://cxl-content.myshopify.com
+### Demo store
+https://cxl-content.myshopify.com
 
-Demo store theme source code: https://github.com/clixell/clixell-content/tree/master/cxl-content-theme
+### Demo store theme source code
+https://github.com/clixell/clixell-content/tree/master/cxl-content-theme
