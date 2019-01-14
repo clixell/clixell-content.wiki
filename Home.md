@@ -11,9 +11,3 @@ Live store using Clixell content: https://www.delivita.co.uk/apps/cxl-content/re
 Demo store: https://cxl-content.myshopify.com
 
 Demo store theme source code: https://github.com/clixell/clixell-content/tree/master/cxl-content-theme
-
-Help docs: https://github.com/clixell/clixell-content/wiki
-
-Issues / Support: https://github.com/clixell/clixell-content/issues
-
-Our terms and conditions can be found here: https://www.clixell.net/pages/terms
